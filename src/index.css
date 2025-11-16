@@ -1,0 +1,74 @@
+/* ============================
+   GLOBAL SIDEBAR DARK MODE
+   ============================ */
+
+/* Sidebar background */
+body.dark .main-sidebar {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+}
+
+/* Sidebar brand logo */
+body.dark .brand-link {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+/* User panel inside sidebar */
+body.dark .user-panel {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+}
+
+/* Sidebar menu items */
+body.dark .nav-sidebar .nav-item .nav-link {
+  color: #dcdcdc !important;
+  background-color: transparent !important;
+}
+
+/* Active menu item */
+body.dark .nav-sidebar .nav-item .nav-link.active {
+  background-color: #333 !important;
+  color: #ffffff !important;
+}
+
+/* Hover on menu item */
+body.dark .nav-sidebar .nav-item .nav-link:hover {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+}
+
+/* Menu icons */
+body.dark .nav-sidebar .nav-item .nav-link i {
+  color: #cccccc !important;
+}
+
+/* Hover icon */
+body.dark .nav-sidebar .nav-item .nav-link:hover i {
+  color: #ffffff !important;
+}
+
+/* Treeview arrow icon */
+body.dark .nav-sidebar .nav-link .right {
+  color: #aaaaaa !important;
+}
+
+/* Sidebar search form */
+body.dark .form-control-sidebar {
+  background-color: #333 !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+body.dark .btn-sidebar {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+/* Sidebar divider lines */
+body.dark .nav-header {
+  color: #bfbfbf !important;
+  background-color: #1a1a1a !important;
+  border-bottom: 1px solid #333 !important;
+}
